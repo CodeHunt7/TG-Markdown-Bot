@@ -1,0 +1,10 @@
+.PHONY: run test build
+
+run:
+	go run .
+
+test:
+	go test ./...
+
+build:
+	go build -o bin/tg-markdown-bot .
